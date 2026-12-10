@@ -27,6 +27,9 @@ cask "collector" do
   desc "Manage Collector from the terminal: issues, logs, projects and source maps"
   homepage "https://github.com/chrom-ar/collector-cli"
 
+  # Added by hand once the CLI was deprecated: a new GoReleaser run would drop it
+  deprecate! date: "2026-12-10", because: :discontinued, replacement_cask: "chroma"
+
   livecheck do
     skip "Auto-generated on release."
   end
